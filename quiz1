@@ -1,0 +1,23 @@
+#include<iostream>
+using namespace std;
+int main(){
+    int N;
+    float storage,amount;
+    float total Earings=0;
+    const float costperGB=15;
+    cont<<"Enter number of custmer:";
+    cin >>N;
+    for(i=1;i<=N;i++){
+ cont<<"Enter storage using by custmer" "<<i<<" (GB):";
+  cin>> storage;
+   amount=storage * costperGB;
+   totalErarning+=amount;
+    cont<<"Amount for custmer"<<i<<":"<<amount;
+   if(amount>2000){
+    cont<<"Heavy user\n";
+ }
+  cont<<endl;
+    }
+  cont<<"Total Earings:"<<totalEarning ;
+  return 0;
+ }
